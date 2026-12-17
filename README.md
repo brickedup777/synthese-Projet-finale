@@ -64,7 +64,7 @@ répond au besoin de visibilité des mannequins et designers indépendants en le
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-![Maquette](mood3601.jpg)
+![Maquette](maquette.jpg)
 
 
 
