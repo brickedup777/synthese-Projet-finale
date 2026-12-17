@@ -80,40 +80,40 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Définir les fonctionnalités principales et le fonctionnement de la plateforme.
+- Tâche : Créer les concepts visuels des avatars
+- Tâche : Réaliser les maquettes de l'interface
+- Intervenants : Game designer, directeur artistique, développeur 3D.
+- Livrable de fin de phase : moodboard et prototype initial.
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Programmer le système de personnalisation des avatars.
+- Tâche : environnements 3D.
+- Tâche : Développer les défilés, les votes et le système de popularité.
+- Intervenants : Programmeurs, artistes 3D, animateurs, UI/UX designers.
+- Livrable de fin de phase : Version jouable avec les fonctionnalités principales.
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Corriger les bugs et optimiser les performances.
+- Tâche : Tester les défilés et les interactions multijoueurs.
+- Tâche : Améliorer les animations, les effets visuels et les sons.
+- Intervenants : Testeurs, développeurs, artistes et concepteurs sonores.
+- Livrable de fin de phase : 
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Organiser régulièrement de nouveaux défilés et événements.
+- Tâche : Ajouter des collections et des vêtements créés par des marques partenaires.
+- Tâche : Maintenir les serveurs et modérer la communauté.
+- Intervenants : Équipe technique, community managers, designers et partenaires de mode.
+- Livrable (ou mesure de succès) : Une communauté active, un nombre croissant de marques partenaires et une augmentation de la participation aux défilés.
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Difficulté à attirer suffisamment de mannequins et de marques au lancement. (solution : collaborer avec des créateurs indépendants et organiser des événements promotionnels pour attirer les premiers participants.)
+- Risque 2 : Les coûts de développement 3D et des serveurs peuvent être élevés. (solution : commencer avec une version prototype)
 
 ## 6. Le plan de financement
 
@@ -123,13 +123,13 @@ Insérez l'image ici
 | 2 | ... |
 | 3 | ... |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Utiliser TikTok et Instagram pour publier de courtes vidéos montrant des défilés 3D et des vêtements créés par des designers indépendants. (pourquoi elle rejoint le public cible : Les vidéos courtes et visuellement attirantes permettent de démontrer rapidement le potentiel du projet et d'encourager les utilisateurs à partager la campagne.)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : RUNWAY360 transforme les défilés de mode traditionnels en expériences numériques interactives. Il permet aux mannequins et aux marques indépendantes de présenter leurs créations dans un environnement 3D accessible à un public international.
+- Ce qui le distingue de la concurrence : Contrairement aux jeux de personnalisation d'avatars classiques, RUNWAY 3D met l'accent sur la visibilité des vrais mannequins et designers indépendants. Elle devient un espace de promotion et de découverte de la mode.
+- Pourquoi il pourrait attirer des contributeurs : Le projet répond à un besoin réel dans l'industrie de la mode : donner plus de visibilité aux petits créateurs et aux mannequins indépendants. Il combine deux univers populaires, la mode et les expériences numériques, tout en offrant des possibilités de collaboration avec des marques réelles.
 
 ## 8. Sources et crédits
 
