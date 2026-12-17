@@ -64,11 +64,9 @@ répond au besoin de visibilité des mannequins et designers indépendants en le
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+![Maquette](mood3601.jpg)
 
-- Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
 
 ## 5. Le plan de développement
 
