@@ -111,9 +111,11 @@ répond au besoin de visibilité des mannequins et designers indépendants en le
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Remerciements dans les crédits du projet.Badge spécial de supporter sur son profil. |
+| 2 | Toutes les récompenses du palier 1.Accès anticipé à la plateforme.
+|
+| 3 | Accès VIP aux défilés exclusifs.Nom affiché dans les crédits des premiers partenaires.Toutes les récompenses précédentes.
+ |
 
 - Promotion de la campagne (1 stratégie) : Utiliser TikTok et Instagram pour publier de courtes vidéos montrant des défilés 3D et des vêtements créés par des designers indépendants. (pourquoi elle rejoint le public cible : Les vidéos courtes et visuellement attirantes permettent de démontrer rapidement le potentiel du projet et d'encourager les utilisateurs à partager la campagne.)
 
