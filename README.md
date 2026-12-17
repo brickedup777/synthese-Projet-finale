@@ -57,7 +57,7 @@ répond au besoin de visibilité des mannequins et designers indépendants en le
 
 ## 3. La direction artistique (moodboard)
 
-<mood3601.jpg>
+
 
 
 ## 4. La maquette
